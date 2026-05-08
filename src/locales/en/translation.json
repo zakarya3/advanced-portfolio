@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "title": "Full Stack Engineer",
+    "cycling_prefix": "I work with",
+    "cta_github": "GitHub",
+    "cta_cv": "View CV"
+  },
+  "about": {
+    "title": "About Me",
+    "bio": "Passionate Full Stack Engineer with solid experience in modern web development using Java, React, NestJS, and Node.js. I design robust and scalable applications, from backend architecture to polished user interfaces. Driven by technical curiosity and precision, I bring commitment and ambition to every project, delivering performant and maintainable solutions.",
+    "languages_title": "Languages",
+    "location": "Rabat, Morocco",
+    "arabic": "Arabic",
+    "french": "French",
+    "english": "English",
+    "native": "Native",
+    "b1": "B1"
+  },
+  "skills": {
+    "title": "Skills",
+    "languages": "Programming Languages",
+    "frameworks": "Frameworks",
+    "databases": "Databases",
+    "devops": "DevOps & Cloud"
+  },
+  "experience": {
+    "title": "Experience",
+    "netopia": {
+      "role": "Full Stack Java / ReactJS Engineer",
+      "company": "Netopia Solution",
+      "period": "May 2025 – Present",
+      "description": "Development of full stack web applications using Java Spring Boot and ReactJS. RESTful API design, third-party service integration, and performance optimization.",
+      "tags": ["Java", "Spring Boot", "ReactJS", "REST API"]
+    },
+    "opineo": {
+      "role": "Backend Node.js / NestJS Developer",
+      "company": "Opineo.io",
+      "period": "Feb 2024 – Feb 2025",
+      "description": "Backend microservices development for innovative products. Cozytrip: collaborative travel platform. LegalAI: AI-powered legal assistant.",
+      "projects": "Projects: Cozytrip, LegalAI",
+      "tags": ["NestJS", "Node.js", "PostgreSQL", "TypeScript"]
+    },
+    "ajicreative": {
+      "role": "Full Stack Node.js / Java Developer",
+      "company": "AjiCréative",
+      "period": "Mar 2023 – Feb 2024",
+      "description": "Design and development of multi-sector SaaS applications. Sheedn: agricultural management. Quiews: queue management system. Flegissime: logistics and delivery.",
+      "projects": "Projects: Sheedn, Quiews, Flegissime",
+      "tags": ["Node.js", "Java", "React", "MySQL", "Docker"]
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "caly": {
+      "name": "Caly",
+      "description": "Full-featured hair and beauty salon management application. Appointment scheduling, client and staff management with real-time analytics dashboard.",
+      "stack": "NestJS · Angular · AWS"
+    },
+    "ai_prompt": {
+      "name": "AI-Prompt",
+      "description": "OpenAI prompt manager with an intuitive interface to create, organize, version, and test artificial intelligence prompts.",
+      "stack": "Java · Spring Boot · Angular"
+    },
+    "task_manager": {
+      "name": "TaskManager",
+      "description": "Collaborative task management app with secure authentication, team assignment, and real-time progress tracking.",
+      "stack": "Spring Boot · React"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's work together",
+    "description": "I'm open to collaboration opportunities, freelance projects, or a full-time position. Feel free to reach out!",
+    "email": "Email",
+    "phone": "Phone",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "portfolio": "Portfolio",
+    "copy_success": "Copied!"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "made_with": "Made with"
+  }
+}
